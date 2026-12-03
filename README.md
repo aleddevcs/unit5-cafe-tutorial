@@ -28,6 +28,8 @@ Your **own prototype** is a different repo, made from a different template. You 
 | `public/assets/` | Bootstrap (already saved here). |
 | `database/` | Empty for now. Used from Week 19. |
 | `public/db-view.php` | A read-only database viewer you will use from Week 19. |
+| `public/db-edit.php` | A database editor (add, change, delete rows) you will use from Week 19. |
+| `src/db.php` | The one place your pages get a database connection. You will use it from Week 19. |
 | `evidence/` | Your practice evidence log and screenshots. |
 | `start.sh`, `start.bat` | Start the server. |
 

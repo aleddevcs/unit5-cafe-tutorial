@@ -1,7 +1,8 @@
 <?php
 // Read-only database viewer for you while you build. It shows your tables and rows,
 // and lets you run a SELECT query. It can NOT change your data.
-// DELETE THIS FILE before you hand in. It is a helper, not part of your prototype.
+// To add, change or delete rows, use db-edit.php.
+// DELETE THIS FILE (and db-edit.php) before you hand in. It is a helper, not part of your prototype.
 
 $dir = __DIR__ . '/../database';
 $files = [];
@@ -80,7 +81,7 @@ function grid(array $rows): void {
 <body>
 <div class="container my-4">
   <h1>Database viewer</h1>
-  <p class="text-muted">Read-only helper for you. <strong>Delete <code>public/db-view.php</code> before you hand in.</strong></p>
+  <p class="text-muted">Read-only helper for you. To add, change or delete rows, open the <a href="db-edit.php<?= $file !== '' ? '?db=' . urlencode($file) . ($table !== '' ? '&table=' . urlencode($table) : '') : '' ?>">database editor</a>. <strong>Delete <code>public/db-view.php</code> and <code>public/db-edit.php</code> before you hand in.</strong></p>
 
   <?php if ($file === ''): ?>
     <div class="alert alert-warning">There is no database file in the <code>database</code> folder yet. Build it first (run <code>seed.php</code>), then refresh this page.</div>
